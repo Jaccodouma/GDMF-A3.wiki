@@ -1,7 +1,20 @@
 # Creating a mission
+This is a guide on how to greate a mission for Generally Dangerous. 
+It is important to realise that as a mission maker, and especially as a Zeus, that you are directly responsible for the enjoyment of other players. Please keep this in mind while creating your missions; the main priority should always be to create an enjoyable mission for our players.
+
+We try to rely as little as possible on the actual mission for non mission-specific systems. This means we can replay older missions with updated frameworks. This means the framework is only responsible for a couple things: 
+ - Setting mission attributes, such as name and author. 
+ - Making sure we have a consistent naming convention. 
+ - Making sure we have a consistent briefing. 
+
+These are all things that work well on their own, and it doesn't matter much if these aren't updated. However, it will always be good to have a backup of you mission somewhere, in case we change something about the framework. 
+
+## Getting started 
+1. Copy the framework over to your mission folder. 
+1. 
 
 ## Gear
-This is a general guideline on what gear to give units. You don't need to follow this. 
+Gear wise, we recommend the following. This is in addition to the weapons and mission specific gear you give the players, and is mainly medical supplies. 
 
 ### **Rifleman**
 A rifleman should roughly have these supplies. 
