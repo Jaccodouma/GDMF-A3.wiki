@@ -1,4 +1,3 @@
-# Creating a mission
 This is a guide on how to greate a mission for Generally Dangerous. 
 It is important to realise that as a mission maker, and especially as a Zeus, that you are directly responsible for the enjoyment of other players. Please keep this in mind while creating your missions; the main priority should always be to create an enjoyable mission for our players.
 
