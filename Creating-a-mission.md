@@ -17,7 +17,7 @@ These are all things that work well on their own, and it doesn't matter much if 
 1. Create your mission! Place down enemies, friendlies, vehicles etc. Change your units' gear and set up any scripts your mission needs. 
 1. Change the decription.ext to fit your mission. Don't change anything below the `loadscreen` line. 
 1. Change the briefing.sqf to fit your mission. Don't touch anything below the `_notes` string. 
-1. Change the picture.paa file into something fitting your mission. There's a template.png included in the framework. Make sure to delete this after! We generally use a screenshot of the environment the mission is in. 
+1. Change the picture.jpg file into something fitting your mission. There's a template.png included in the framework. Make sure to delete this file after! We generally use a screenshot of the environment the mission is in. 
 
 ## Gear
 Gear wise, we recommend the following. This is in addition to the weapons and mission specific gear you give the players, and is mainly medical supplies. 
