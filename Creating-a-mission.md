@@ -14,7 +14,7 @@ These are all things that work well on their own, and it doesn't matter much if 
 * We replay our missions. You could take this into account by adding some randomness to things. 
 
 ## Getting started 
-1. Copy the framework over to your mission folder. 
+1. [Download](https://github.com/Jaccodouma/GDMF-A3/archive/refs/heads/main.zip) the framework and copy it over to your mission folder. You can ignore the `.gitattributes` and `.gitignore` files. 
 1. Create your mission! Place down enemies, friendlies, vehicles etc. Change your units' gear and set up any scripts your mission needs. 
 1. Change the decription.ext to fit your mission. Don't change anything below the `loadscreen` line. 
 1. Change the briefing.sqf to fit your mission. Don't touch anything below the `_notes` string. 
