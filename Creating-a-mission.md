@@ -5,6 +5,7 @@ We try to rely as little as possible on the actual mission for non mission-speci
  - Setting mission attributes, such as name and author. 
  - Making sure we have a consistent naming convention. 
  - Making sure we have a consistent briefing. 
+ - Set up mission file for using CBA Macros. 
 
 These are all things that work well on their own, and it doesn't matter much if these aren't updated. However, it will always be good to have a backup of you mission somewhere, in case we change something about the framework. 
 
