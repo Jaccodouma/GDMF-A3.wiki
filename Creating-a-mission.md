@@ -8,9 +8,16 @@ We try to rely as little as possible on the actual mission for non mission-speci
 
 These are all things that work well on their own, and it doesn't matter much if these aren't updated. However, it will always be good to have a backup of you mission somewhere, in case we change something about the framework. 
 
+## General notes
+* We try to keep our missions fairly short. Try to aim for 45 to 90 minutes. This allows us to do multiple missions per game night. 
+* We replay our missions. You could take this into account by adding some randomness to things. 
+
 ## Getting started 
 1. Copy the framework over to your mission folder. 
-1. 
+1. Create your mission! Place down enemies, friendlies, vehicles etc. Change your units' gear and set up any scripts your mission needs. 
+1. Change the decription.ext to fit your mission. Don't change anything below the `loadscreen` line. 
+1. Change the briefing.sqf to fit your mission. Don't touch anything below the `_notes` string. 
+1. Change the picture.paa file into something fitting your mission. There's a template.png included in the framework. Make sure to delete this after! We generally use a screenshot of the environment the mission is in. 
 
 ## Gear
 Gear wise, we recommend the following. This is in addition to the weapons and mission specific gear you give the players, and is mainly medical supplies. 
