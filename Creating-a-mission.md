@@ -49,3 +49,6 @@ A medic should have roughly these supplies in addition to the regular supplies.
 | 4x | Personal Aid Kit | `ACE_personalAidKit` |
 | 8x | Tourniquet (CAT) | `ACE_tourniquet` |
 | 8x | Splint | `ACE_splint` |
+
+# Radios
+[This page](https://acre2.idi-systems.com/wiki/user/basic-concepts) shows radios and their ranges.
