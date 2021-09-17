@@ -51,4 +51,4 @@ A medic should have roughly these supplies in addition to the regular supplies.
 | 8x | Splint | `ACE_splint` |
 
 # Radios
-[This page](https://acre2.idi-systems.com/wiki/user/basic-concepts) shows radios and their ranges.
+[This page](https://acre2.idi-systems.com/wiki/user/basic-concepts) shows radios and their ranges. Our framework now includes a script that automatically adds specific radios to specific units. You can change this in `init.sqf`, but the defaults should suffice. 
