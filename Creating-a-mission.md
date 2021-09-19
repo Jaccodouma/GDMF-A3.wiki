@@ -32,7 +32,6 @@ A rifleman should roughly have these supplies.
 | 2x | Tourniquet (CAT) | `ACE_tourniquet` |
 | 2x | Blood IV (250ml) | `ACE_bloodIV_250` |
 | 1x | Splint | `ACE_splint` |
-| 1x | AN/PRC-343 | `ACRE_PRC343` |
 
 You can also decide to give (some) units an Entrenching Tool (`ACE_EntrenchingTool`). 
 
