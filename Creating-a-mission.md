@@ -52,11 +52,11 @@ A medic should have roughly these supplies in addition to the regular supplies.
 [This page](https://acre2.idi-systems.com/wiki/user/basic-concepts) shows radios and their ranges. Our framework now includes a script that automatically adds specific radios to specific units. You can change this in `init.sqf`, but the defaults should suffice. 
 
 # My process (roughly)
-1 I select a map, and start to look around for a fun idea/region. When I settle on a region I select it using the "Cover Map" module. 
-1 I create a rough outline of the mission using map markers (where we start, where the objectives are) 
-1 Come up with what forces we'll be playing as and against. 
-1 Start creating the objectives and populating the area with enemies. 
-1 Create other special things (reinforcements, scripts etc)
-1 Create friendlies and set their gear
-1 Create the trigger for the ending.
-1 Finish up by adding the briefing etc. 
+1. I select a map, and start to look around for a fun idea/region. When I settle on a region I select it using the "Cover Map" module. 
+1. I create a rough outline of the mission using map markers (where we start, where the objectives are) 
+1. Come up with what forces we'll be playing as and against. 
+1. Start creating the objectives and populating the area with enemies. 
+1. Create other special things (reinforcements, scripts etc)
+1. Create friendlies and set their gear
+1. Create the trigger for the ending.
+1. Finish up by adding the briefing etc. 
