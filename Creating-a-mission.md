@@ -42,8 +42,8 @@ A medic should have roughly these supplies in addition to the regular supplies.
 | Amount | Name | Classname |
 | --- | --- | --- |
 | 60x | Bandage (basic) | `ACE_fieldDressing` |
-| 20x | Morphine Autoinjector | `ACE_morphine` |
-| 15x | Epinephrine Autoinjector | `ACE_epinephrine` |
+| 10x | Morphine Autoinjector | `ACE_morphine` |
+| 20x | Epinephrine Autoinjector | `ACE_epinephrine` |
 | 4x | Blood IV (1000ml) | `ACE_bloodIV_1000` |
 | 6x | Blood IV (500ml) | `ACE_bloodIV_500` |
 | 8x | Blood IV (250ml) | `ACE_bloodIV_250` |
