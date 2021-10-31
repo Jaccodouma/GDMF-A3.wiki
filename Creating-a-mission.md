@@ -15,13 +15,12 @@ These are all things that work well on their own, and it doesn't matter much if 
 
 ## General notes
 * We try to keep our missions fairly short. Try to aim for 45 to 90 minutes. This allows us to do multiple missions per game night. 
-* We replay our missions. You could take this into account by adding some randomness to things.
+* We replay our missions. You could take this into account by adding some element of randomness to your missions (i.e. chance of enemies spawning in different areas).
 
-## Getting started 
+## Using the framework
 1. [Download](https://github.com/Jaccodouma/GDMF-A3/archive/refs/heads/main.zip) the framework and copy it over to your mission folder. You can ignore the `.gitattributes` and `.gitignore` files. 
 1. Create your mission! Place down enemies, friendlies, vehicles etc. Change your units' gear and set up any scripts your mission needs. 
     * We have a script that deletes all items in a unit's inventory and replaces it with our recommended ACE Medical items. Keep in mind that this may remove some things such as explosives clackers etc. To use it, press `ctrl + D`, paste `call compile preprocessFileLineNumbers "scripts\set3DENGear.sqf";` and execute.
-    * Try to make heavy use of randomization to aid replayability. You can give waypoints a random area. Also using LAMBS or FEN makes populating the area a lot simpler. My personal favourites are "Task Camp", "Task Garrison" and "Task Patrol" in "LAMBS Danger Waypoints".
 1. Change the decription.ext to fit your mission. Don't change anything below the `loadscreen` line. 
 1. Change the briefing.sqf to fit your mission. Don't touch anything below the `_notes` string. 
 1. Change the picture.jpg file into something fitting your mission. There's a template.png included in the framework. Make sure to delete this file after! We generally use a screenshot of the environment the mission is in. 
@@ -54,7 +53,7 @@ A medic should have roughly these supplies in addition to the regular supplies.
 | 8x | Tourniquet (CAT) | `ACE_tourniquet` |
 | 8x | Splint | `ACE_splint` |
 
-### **Loadouts**
+# **Loadouts**
 Firstly, we do not use the arsenal or any form of selecting weapons. Players use what they spawn with- all in the interest of balance and teamplay.
 
 When it comes to loadouts, historical authenticity is encouraged in order to create a specific theme or setting for a mission.
@@ -66,7 +65,7 @@ The way you set up loadouts has a big impact on how a mission flows and how play
 Therefore, where possible we encourage the following:
 1. The use of shorter range optics for most roles besides marksman or squad leader for example
 2. Having mutually supportive roles (i.e. Assitant gunners/AT or spotters)
-3. Generally considering how the loadouts in your mission will affect gameplay.
+3. Generally considering how the loadouts in your mission will affect gameplay. Too much AT makes armoured threats less of a problem for example.
 
 # Radios
 [This page](https://acre2.idi-systems.com/wiki/user/basic-concepts) shows radios and their ranges. Our framework now includes a script that automatically adds specific radios to specific units. You can change this in `init.sqf`, but the defaults should suffice. 
