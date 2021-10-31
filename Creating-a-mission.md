@@ -73,7 +73,7 @@ Firstly, we do not use the arsenal or any form of selecting weapons. Players use
 
 When it comes to loadouts, historical authenticity is encouraged in order to create a specific theme or setting for a mission.
 
-With that said, it is absolutely not the most important aspect of good mission making and, if done poorly can create its own problems.
+With that said, it is absolutely not the most important aspect of good mission making and can be a source of problems if done poorly.
 
 The way you set up loadouts has a big impact on how a mission flows and how players work in teams. For exmaple, if everyone had access to binoculars and powerful optics, this would make long range engagements too easy- meaning there would be less focus on tactics and movement.
 
@@ -117,7 +117,7 @@ If you wish to include respawning in your operation. You should avoid giving pla
 1. Come up with what forces we'll be playing as and against. 
 1. Start creating the objectives and populating the area with enemies. 
 1. Create other special things (reinforcements, scripts etc)
-1. Create friendlies and set their gear
+1. Create friendlies and set their gear/loadouts
 1. Create the trigger for the ending.
 1. Finish up by adding the briefing etc. 
 
