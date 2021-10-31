@@ -84,7 +84,7 @@ Therefore, where possible we encourage the following:
 # Radios
 [This page](https://acre2.idi-systems.com/wiki/user/basic-concepts) shows radios and their ranges. Our framework now includes a script that automatically adds specific radios to specific units. You can change this in `init.sqf`, but the defaults should suffice.
 
-#Support and assets
+# Support and assets
 In 99% of cases, support assets such as aircraft or tanks are just that- support. Their role is to support and complement infantry as this encourages the greatest level of teamwork and ensures a mission is more balanced.
 
 Think about the following:
