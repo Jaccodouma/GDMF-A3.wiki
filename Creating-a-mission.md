@@ -133,4 +133,6 @@ Does this mission encourage teamwork?
 Is my mission too complicated or challenging for a small group?
 Can it be completed in 90 minutes or less?
 
+Keep it simple, stupid! Keeping your mission relatively straight forwards and easy to understand is a great way to start out with mission making.
+
 Best of luck with creating your mission! If you have any questions, remember that we're all one team- ask for help from other members or staff. :)
