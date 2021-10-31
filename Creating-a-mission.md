@@ -3,7 +3,7 @@ This is a guide on how to greate a mission for Generally Dangerous.
 Some aspects of this guide are mandatory- that is to say a minimum for a mission to work.
 Other sections are either reccomendations or aspects of mission making that we strongly encourage.
 
-It is important to realise that as a mission maker, you are directly responsible for the enjoyment of other players and the smoothe running of a gamenight. Keep this in mind while creating your missions; the main priority is always to make an enjoyable mission for our members.
+It is important to realise that as a mission maker, you are directly responsible for the enjoyment of other players and the smooth running of a gamenight. Keep this in mind while creating your missions; the main priority is always to make an enjoyable mission for our members.
 
 We try to rely as little as possible on the actual mission for non mission-specific systems. This means we can replay older missions with updated frameworks. This means the framework is only responsible for a couple things: 
  - Setting mission attributes, such as name and author. 
