@@ -73,9 +73,9 @@ Firstly, we do not use the arsenal or any form of selecting weapons. Players use
 
 When it comes to loadouts, historical authenticity is encouraged in order to create a specific theme or setting for a mission.
 
-With that said, it is absolutely not the most important aspect of good mission making.
+With that said, it is absolutely not the most important aspect of good mission making and, if done poorly can create its own problems.
 
-The way you set up loadouts has a big impact on how a mission flows and how players work in teams. For exmaple, if everyone had access to binoculars and powerful optics, this would compromise the level of teamwork in a mission.
+The way you set up loadouts has a big impact on how a mission flows and how players work in teams. For exmaple, if everyone had access to binoculars and powerful optics, this would make long range engagements too easy- meaning there would be less focus on tactics and movement.
 
 Therefore, where possible we encourage the following:
 1. The use of shorter range optics for most roles besides marksman or squad leader for example
@@ -102,7 +102,7 @@ It's very important that you avoid making your mission too restrictive (i.e. For
 
 We are not a re-enactment group. An authentic theme and setting is good but you should avoid making your missions too linear. Remember that we aim for replayability and therefore multiple ways of completing a mission is a bonus!
 
-Make sure to put a lot of thought into exactly where your mission will be taking place. Take some time to survey the area in the editor to pick out locations and identify locations/terrain features that players are likely to use and design your mission around this. Work with the map, not against it!
+Make sure to put a lot of thought into exactly where your mission will be taking place. Pick your map and location then take some time to survey the area in the editor to pick out locations and identify locations/terrain features that players are likely to use and design your mission around this. Work with the map, not against it!
 
 Think about which map will best suit your mission. Alternatively, do the same process but backwards.
 
