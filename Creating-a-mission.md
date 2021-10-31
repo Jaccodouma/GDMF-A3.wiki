@@ -1,5 +1,9 @@
 This is a guide on how to greate a mission for Generally Dangerous. 
-It is important to realise that as a mission maker, and especially as a Zeus, that you are directly responsible for the enjoyment of other players. Please keep this in mind while creating your missions; the main priority should always be to create an enjoyable mission for our players.
+
+Some aspects of this guide are mandatory- that is to say a minimum for a mission to work.
+Other sections are either reccomendations or aspects of mission making that we strongly encourage.
+
+It is important to realise that as a mission maker, you are directly responsible for the enjoyment of other players and the smoothe running of a gamenight. Keep this in mind while creating your missions; the main priority is always to make an enjoyable mission for our members.
 
 We try to rely as little as possible on the actual mission for non mission-specific systems. This means we can replay older missions with updated frameworks. This means the framework is only responsible for a couple things: 
  - Setting mission attributes, such as name and author. 
@@ -11,7 +15,7 @@ These are all things that work well on their own, and it doesn't matter much if 
 
 ## General notes
 * We try to keep our missions fairly short. Try to aim for 45 to 90 minutes. This allows us to do multiple missions per game night. 
-* We replay our missions. You could take this into account by adding some randomness to things. 
+* We replay our missions. You could take this into account by adding some randomness to things.
 
 ## Getting started 
 1. [Download](https://github.com/Jaccodouma/GDMF-A3/archive/refs/heads/main.zip) the framework and copy it over to your mission folder. You can ignore the `.gitattributes` and `.gitignore` files. 
@@ -49,6 +53,20 @@ A medic should have roughly these supplies in addition to the regular supplies.
 | 8x | Blood IV (250ml) | `ACE_bloodIV_250` |
 | 8x | Tourniquet (CAT) | `ACE_tourniquet` |
 | 8x | Splint | `ACE_splint` |
+
+### **Loadouts**
+Firstly, we do not use the arsenal or any form of selecting weapons. Players use what they spawn with- all in the interest of balance and teamplay.
+
+When it comes to loadouts, historical authenticity is encouraged in order to create a specific theme or setting for a mission.
+
+With that said, it is absolutely not the most important aspect of good mission making.
+
+The way you set up loadouts has a big impact on how a mission flows and how players work in teams. For exmaple, if everyone had access to binoculars and powerful optics, this would compromise the level of teamwork in a mission.
+
+Therefore, where possible we encourage the following:
+1. The use of shorter range optics for most roles besides marksman or squad leader for example
+2. Having mutually supportive roles (i.e. Assitant gunners/AT or spotters)
+3. Generally considering how the loadouts in your mission will affect gameplay.
 
 # Radios
 [This page](https://acre2.idi-systems.com/wiki/user/basic-concepts) shows radios and their ranges. Our framework now includes a script that automatically adds specific radios to specific units. You can change this in `init.sqf`, but the defaults should suffice. 
