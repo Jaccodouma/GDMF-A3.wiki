@@ -18,6 +18,7 @@ These are all things that work well on their own, and it doesn't matter much if 
 * We replay our missions. You could take this into account by adding some element of randomness to your missions (i.e. chance of enemies spawning in different areas).
 * We don't use the virtual arsenal or any other form of loadout selection. Players spawn with the loadouts you have assigned them.
 * Teamwork, a mature atmosphere, and enjoyment is what we strive for. Always think about this when going about designing a mission.
+* Historical authenticity is not the be all or end all.
 * MOST of our missions are 1 life only. At the very least, players should not be able to teleport after dying.
 * Finally, each and every new mission MUST be tested on the server before it goes live as a playable mission.
 
@@ -123,7 +124,7 @@ If you wish to include respawning in your operation. You should avoid giving pla
 # Final notes
 It's worth remembering once again that the absolute priority is making a mission that strongly encourages teamwork and is enjoyable for everyone.
 
-Creating a mission requires a lot of thought into exactly how we would go about playing it on any given gamenight.
+Creating a mission requires a lot of thought into exactly how we would go about playing it on any given gamenight. Take your time and plan things out.
 
 Ask yourself:
 Are there multiple ways this mission can be completed?
