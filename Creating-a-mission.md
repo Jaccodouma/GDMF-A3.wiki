@@ -13,7 +13,7 @@ We try to rely as little as possible on the actual mission for non mission-speci
 
 These are all things that work well on their own, and it doesn't matter much if these aren't updated. However, it will always be good to have a backup of you mission somewhere, in case we change something about the framework.
 
-## General notes
+# General notes
 * We try to keep our missions fairly short. Try to aim for 45 to 90 minutes. This allows us to do multiple missions per game night. 
 * We replay our missions. You could take this into account by adding some element of randomness to your missions (i.e. chance of enemies spawning in different areas).
 * We don't use the virtual arsenal or any other form of loadout selection. Players spawn with the loadouts you have assigned them.
@@ -21,7 +21,7 @@ These are all things that work well on their own, and it doesn't matter much if 
 * MOST of our missions are 1 life only. At the very least, players should not be able to teleport after dying.
 * Finally, each and every new mission MUST be tested on the server before it goes live as a playable mission.
 
-## Using the framework
+# Using the framework
 1. [Download](https://github.com/Jaccodouma/GDMF-A3/archive/refs/heads/main.zip) the framework and copy it over to your mission folder. You can ignore the `.gitattributes` and `.gitignore` files. 
 1. Create your mission! Place down enemies, friendlies, vehicles etc. Change your units' gear and set up any scripts your mission needs. 
     * We have a script that deletes all items in a unit's inventory and replaces it with our recommended ACE Medical items. Keep in mind that this may remove some things such as explosives clackers etc. To use it, press `ctrl + D`, paste `call compile preprocessFileLineNumbers "scripts\set3DENGear.sqf";` and execute.
@@ -29,7 +29,7 @@ These are all things that work well on their own, and it doesn't matter much if 
 1. Change the briefing.sqf to fit your mission. Don't touch anything below the `_notes` string. 
 1. Change the picture.jpg file into something fitting your mission. There's a template.png included in the framework. Make sure to delete this file after! We generally use a screenshot of the environment the mission is in.
 
-## Mission maker role
+# Mission maker role
 Since mission making is a very important job, you'll need to do a few things before becoming a regular mission maker.
 1. Read this guide.
 1. Speak to a staff member and confirm that you've read and agree with these guidelines. From there you'll be given further advice and accepted as a probationary mission maker.
