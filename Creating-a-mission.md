@@ -50,7 +50,7 @@ A rifleman should roughly have these supplies.
 | 20x | Bandage (basic) | `ACE_fieldDressing` |
 | 4x | Morphine Autoinjector | `ACE_morphine` |
 | 2x | Tourniquet (CAT) | `ACE_tourniquet` |
-| 2x | Blood IV (250ml) | `ACE_bloodIV_250` |
+| 1x | Blood IV (500ml) | `ACE_bloodIV_500` |
 | 1x | Splint | `ACE_splint` |
 
 You can also decide to give (some) units an Entrenching Tool (`ACE_EntrenchingTool`). 
@@ -63,8 +63,7 @@ A medic should have roughly these supplies in addition to the regular supplies.
 | 10x | Morphine Autoinjector | `ACE_morphine` |
 | 20x | Epinephrine Autoinjector | `ACE_epinephrine` |
 | 4x | Blood IV (1000ml) | `ACE_bloodIV_1000` |
-| 6x | Blood IV (500ml) | `ACE_bloodIV_500` |
-| 8x | Blood IV (250ml) | `ACE_bloodIV_250` |
+| 15x | Blood IV (500ml) | `ACE_bloodIV_500` |
 | 8x | Tourniquet (CAT) | `ACE_tourniquet` |
 | 8x | Splint | `ACE_splint` |
 
